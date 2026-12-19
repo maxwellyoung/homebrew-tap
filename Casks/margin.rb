@@ -2,8 +2,7 @@ cask "margin" do
   version "1.2-59"
   sha256 "04a0810efa0dc55b96bb7220a84ee479ec59b5dd2cb19e419a46258ca9e14aa7"
 
-  url "https://github.com/maxwellyoung/margin-releases/releases/download/v#{version}/Margin.dmg",
-      verified: "github.com/maxwellyoung/margin-releases/"
+  url "https://github.com/maxwellyoung/margin-releases/releases/download/v#{version}/Margin.dmg"
   name "Margin"
   desc "Local-first call recorder, offline Whisper transcriber, and MCP context library"
   homepage "https://margin.maxwellyoung.info/"
@@ -17,7 +16,7 @@ cask "margin" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Margin.app"
   binary "#{appdir}/Margin.app/Contents/Resources/bin/margin"
